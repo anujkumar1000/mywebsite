@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-5">
+        <div class="card shadow-lg p-4">
+
+            <h3 class="text-center text-dark mb-4">Create Account</h3>
+
+            <form method="post">
+
+                <div class="mb-3">
+                    <label class="form-label text-dark">Full Name</label>
+                    <input type="text" name="FullName" class="form-control" required />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label text-dark">Email</label>
+                    <input type="email" name="Email" class="form-control" required />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label text-dark">Password</label>
+                    <input type="password" name="Password" class="form-control" required />
+                </div>
+
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-dark">Register</button>
+                </div>
+
+            </form>
+
+            <div class="text-center mt-3">
+                <a href="/Account/Login" class="text-dark">Already have an account?</a>
+            </div>
+
+        </div>
+    </div>
+</div>
